@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Academic Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=display" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="EduTrack home">
+      <span class="brand-mark">e</span>
+      <span>EduTrack</span>
+    </a>
+
+    <nav class="nav-list" aria-label="Main navigation">
+      <button class="nav-item active" data-section="dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></button>
+      <button class="nav-item" data-section="courses"><span class="nav-icon">▣</span><span>My Courses</span></button>
+      <button class="nav-item" data-section="assignments"><span class="nav-icon">✓</span><span>Assignments</span></button>
+      <button class="nav-item" data-section="schedule"><span class="nav-icon">▦</span><span>Schedule</span></button>
+      <button class="nav-item" data-section="grades"><span class="nav-icon">▥</span><span>Grades</span></button>
+      <button class="nav-item" data-section="messages"><span class="nav-icon">◫</span><span>Messages</span><b class="badge">3</b></button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <button class="nav-item"><span class="nav-icon">⚙</span><span>Settings</span></button>
+      <button class="nav-item"><span class="nav-icon">?</span><span>Help & Support</span></button>
+      <div class="profile">
+        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80" alt="Alex Morgan">
+        <div><strong>Alex Morgan</strong><span>Student</span></div>
+        <button aria-label="Profile options">•••</button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-button" aria-label="Open menu">☰</button>
+      <div class="welcome">
+        <p>Tuesday, October 24</p>
+        <h1>Good morning, Alex! <span>👋</span></h1>
+      </div>
+      <div class="top-actions">
+        <label class="search"><span>⌕</span><input type="search" placeholder="Search courses, assignments..."></label>
+        <button class="icon-button notification" aria-label="Notifications">♢<span></span></button>
+      </div>
+    </header>
+
+    <section class="content">
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-icon purple">◫</div><div><p>Courses</p><strong>6</strong><span class="trend purple-text">2 in progress</span></div></article>
+        <article class="stat-card"><div class="stat-icon orange">✓</div><div><p>Assignments</p><strong>12</strong><span class="trend orange-text">4 due this week</span></div></article>
+        <article class="stat-card"><div class="stat-icon green">◎</div><div><p>Average Grade</p><strong>92.5%</strong><span class="trend green-text">↑ 2.4% this month</span></div></article>
+        <article class="stat-card"><div class="stat-icon blue">◷</div><div><p>Study Hours</p><strong>28h</strong><span class="trend blue-text">This month</span></div></article>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="left-column">
+          <section class="panel courses-panel">
+            <div class="panel-heading"><div><h2>My Courses</h2><p>Continue learning</p></div><button class="text-button">View all <span>→</span></button></div>
+            <div class="course-list">
+              <article class="course-card">
+                <div class="course-accent blue-accent"><span>UI</span></div>
+                <div class="course-info"><div class="course-meta"><span>DESIGN</span><b>75%</b></div><h3>UI/UX Design Fundamentals</h3><div class="progress"><i style="width:75%"></i></div><p>Next: Color Theory <span>12 lessons</span></p></div>
+                <button class="continue-button">Continue <span>→</span></button>
+              </article>
+              <article class="course-card">
+                <div class="course-accent purple-accent"><span>&lt;/&gt;</span></div>
+                <div class="course-info"><div class="course-meta"><span>DEVELOPMENT</span><b>60%</b></div><h3>Advanced JavaScript</h3><div class="progress"><i style="width:60%"></i></div><p>Next: Async Patterns <span>18 lessons</span></p></div>
+                <button class="continue-button">Continue <span>→</span></button>
+              </article>
+              <article class="course-card">
+                <div class="course-accent green-accent"><span>DB</span></div>
+                <div class="course-info"><div class="course-meta"><span>DATABASE</span><b>45%</b></div><h3>Database Management</h3><div class="progress"><i style="width:45%"></i></div><p>Next: SQL Joins <span>20 lessons</span></p></div>
+                <button class="continue-button">Continue <span>→</span></button>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel assignments-panel">
+            <div class="panel-heading"><div><h2>Upcoming Assignments</h2><p>Keep on track</p></div><button class="text-button">View calendar <span>→</span></button></div>
+            <div class="assignment-list">
+              <article class="assignment"><div class="assignment-date"><strong>26</strong><span>OCT</span></div><div class="assignment-info"><h3>Wireframe Prototype</h3><p>UI/UX Design Fundamentals</p></div><span class="status urgent">Due in 2 days</span></article>
+              <article class="assignment"><div class="assignment-date"><strong>28</strong><span>OCT</span></div><div class="assignment-info"><h3>Promises & Async/Await Quiz</h3><p>Advanced JavaScript</p></div><span class="status soon">Due in 4 days</span></article>
+              <article class="assignment"><div class="assignment-date"><strong>31</strong><span>OCT</span></div><div class="assignment-info"><h3>Database Schema Project</h3><p>Database Management</p></div><span class="status later">Due in 7 days</span></article>
+            </div>
+          </section>
+        </div>
+
+        <aside class="right-column">
+          <section class="panel schedule-panel">
+            <div class="panel-heading"><div><h2>Today's Schedule</h2><p>Tuesday, Oct 24</p></div><button class="more-button">•••</button></div>
+            <div class="timeline">
+              <article class="event"><time>09:00<br><span>AM</span></time><div class="event-card blue-event"><b>UI/UX Design</b><p>Design Lab 204</p><span>09:00 – 10:30 AM</span></div></article>
+              <article class="event"><time>11:00<br><span>AM</span></time><div class="event-card purple-event"><b>JavaScript Workshop</b><p>Online Class</p><span>11:00 – 12:30 PM</span></div></article>
+              <article class="event"><time>02:00<br><span>PM</span></time><div class="event-card orange-event"><b>Study Session</b><p>Library, Room 12</p><span>02:00 – 03:30 PM</span></div></article>
+            </div>
+          </section>
+
+          <section class="panel progress-panel">
+            <div class="panel-heading"><div><h2>Grade Overview</h2><p>Current semester</p></div></div>
+            <div class="grade-ring"><div class="ring" style="--progress:92.5"><div><strong>92.5%</strong><span>GPA 3.8</span></div></div></div>
+            <div class="grade-list"><div><span><i class="dot blue-dot"></i>Assignments</span><strong>94%</strong></div><div><span><i class="dot purple-dot"></i>Quizzes</span><strong>89%</strong></div><div><span><i class="dot green-dot"></i>Exams</span><strong>95%</strong></div></div>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div class="overlay"></div>
+  <script src="script.js"></script>
+</body>
+</html>
